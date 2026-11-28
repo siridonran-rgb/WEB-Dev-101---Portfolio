@@ -1,0 +1,111 @@
+/* ปรับสีหลัก (เขียวเข้ม) ของ Portfolio สำหรับโหมดสว่างได้ตรงนี้ */
+:root {
+  --portfolio-accent: #1b4d3e;
+  --portfolio-accent-hover: #143b2f;
+  --portfolio-accent-soft: rgba(27, 77, 62, 0.1);
+}
+
+/* ปรับสี accent สำหรับโหมดมืดให้อ่านง่ายบนพื้นหลังสีเข้ม */
+[data-bs-theme="dark"] {
+  --portfolio-accent: #4ca688;
+  --portfolio-accent-hover: #62ba9c;
+  --portfolio-accent-soft: rgba(76, 166, 136, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+.brand-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background-color: var(--portfolio-accent);
+  display: inline-block;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--portfolio-accent);
+}
+
+.hero-card {
+  border-left: 4px solid var(--portfolio-accent);
+}
+
+.section-title {
+  display: inline-block;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--portfolio-accent);
+}
+
+.accent-badge {
+  background-color: var(--portfolio-accent-soft);
+  color: var(--portfolio-accent);
+  border: 1px solid var(--portfolio-accent);
+  font-weight: 600;
+}
+
+.accent-card {
+  border-top: 3px solid var(--portfolio-accent);
+}
+
+.btn-accent {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background-color: var(--portfolio-accent-hover);
+  border-color: var(--portfolio-accent-hover);
+  color: #ffffff;
+}
+
+[data-bs-theme="dark"] .btn-accent {
+  color: #0f1715;
+  font-weight: 600;
+}
+
+.education-list {
+  border-left: 2px solid var(--bs-border-color);
+  padding-left: 1.25rem;
+}
+
+.education-item {
+  position: relative;
+  padding-bottom: 1.25rem;
+}
+
+.education-item:last-child {
+  padding-bottom: 0;
+}
+
+.education-item::before {
+  content: "";
+  position: absolute;
+  left: -1.62rem;
+  top: 0.45rem;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background-color: var(--portfolio-accent);
+}
+
+.education-year {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--portfolio-accent);
+  margin-bottom: 0.15rem;
+}
